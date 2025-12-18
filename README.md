@@ -245,14 +245,6 @@ npm run test:coverage
 
 The backend API documentation is available at http://localhost:8000/docs when the backend server is running.
 
-## Contributors
-
-- Prakhar Singhal
-- Hemang Jain
-- Divyansh Pandey
-- Mohak Somani
-- Sanchit Jalan
-
 ## License
 
 [License information to be added]
